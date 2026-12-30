@@ -1,0 +1,10 @@
+{
+  "name": "recall-check",
+  "version": "0.1.0",
+  "description": "Do your AI assistants remember what you told the others? A test for shared MCP memory.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "recall-check": "recall-check.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}

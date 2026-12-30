@@ -1,0 +1,8 @@
+{
+  "throwaway": true,
+  "server": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-memory"], "env": { "MEMORY_FILE_PATH": "{tmp}/memory.jsonl" } },
+  "save": { "tool": "create_entities", "args": { "entities": [{ "name": "{id} {fact}", "entityType": "note", "observations": ["{fact}"] }] } },
+  "search": { "tool": "read_graph", "args": {} },
+  "readTools": ["search_nodes", "read_graph", "open_nodes"],
+  "askers": ["claude", "codex"]
+}

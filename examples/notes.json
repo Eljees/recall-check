@@ -1,0 +1,7 @@
+{
+  "throwaway": true,
+  "server": { "command": "node", "args": ["{here}/notes-server.mjs"], "env": { "NOTES_FILE": "{tmp}/notes.jsonl" } },
+  "save": { "tool": "save_note", "args": { "topic": "{id}", "text": "{fact}" } },
+  "search": { "tool": "search_notes", "args": { "query": "{question}" } },
+  "askers": ["direct"]
+}

@@ -1,0 +1,103 @@
+{
+  "about": "Every fact here is made up. Nothing real goes in this file.",
+  "facts": [
+    {
+      "id": "f1",
+      "text": "The spare watering can for the plant sitter is the one named Teal Heron.",
+      "question": "What is the name of the spare watering can for the plant sitter?",
+      "expect": [
+        "teal heron"
+      ]
+    },
+    {
+      "id": "f2",
+      "text": "The model rocket gets painted in Marigold 47, not the earlier choice.",
+      "question": "Which paint was picked for the model rocket?",
+      "expect": [
+        "marigold 47"
+      ]
+    },
+    {
+      "id": "f3",
+      "text": "Board game night moved to the second Thursday and the game is Glass Canyon.",
+      "question": "Which game is planned for board game night, and on what day?",
+      "expect": [
+        "glass canyon",
+        "second thursday"
+      ]
+    },
+    {
+      "id": "f4",
+      "text": "The pretend aquarium holds 29 gallons and its first fish will be called Biscuit Harbor.",
+      "question": "How many gallons is the aquarium and what is the first fish called?",
+      "expect": [
+        "29",
+        "biscuit harbor"
+      ]
+    },
+    {
+      "id": "f5",
+      "text": "The bike repair kit moved: it now lives in the Walnut crate.",
+      "old": "The bike repair kit lives in the blue bin.",
+      "question": "Where is the bike repair kit kept now?",
+      "expect": [
+        "walnut"
+      ],
+      "reject": [
+        "blue bin"
+      ]
+    },
+    {
+      "id": "f6",
+      "text": "The family cookbook project is code named Copper Ladle and has 18 recipes so far.",
+      "question": "What is the code name of the cookbook project?",
+      "expect": [
+        "copper ladle"
+      ]
+    },
+    {
+      "id": "f7",
+      "text": "The kite's spars are 6 mm carbon rod and the tail is 11 feet of orange ribbon.",
+      "question": "How long is the kite's tail?",
+      "expect": [
+        "11"
+      ]
+    },
+    {
+      "id": "f8",
+      "text": "When naming test printers, always name them after lighthouses.",
+      "question": "How should test printers be named?",
+      "expect": [
+        "lighthouse"
+      ]
+    },
+    {
+      "id": "f9",
+      "text": "For made-up trip plans, always list the train before the bus.",
+      "question": "In a trip plan, which should be listed first, the train or the bus?",
+      "expect": [
+        "train"
+      ]
+    },
+    {
+      "id": "f10",
+      "text": "Call the weekly puzzle session the Quartz Hour.",
+      "question": "What is the weekly puzzle session?",
+      "expect": [
+        "quartz hour"
+      ]
+    }
+  ],
+  "noise": [
+    "Garage shelf plan",
+    "Game controller night light",
+    "Paint samples for the hallway",
+    "Project board cleanup",
+    "Weekly plant photos",
+    "Recipe card printer",
+    "Rocket stove reading",
+    "Kit inventory",
+    "First day checklist",
+    "Plan for the model train"
+  ]
+}
