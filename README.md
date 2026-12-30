@@ -4,7 +4,7 @@ Do your AI assistants remember what you told the others? If you share one memory
 memory server), this checks that it works end to end: it saves ten made-up facts, buries them under unrelated notes,
 then asks each assistant for them and scores the answers. A fact that changed only counts with the new value.
 
-    git clone <this repo> && cd recall-check
+    git clone https://github.com/FieldHacker/recall-check && cd recall-check
     npm test
     node recall-check.mjs                                   # the built-in example memory, no AI, no network
     node recall-check.mjs --only claude,codex               # ask the real assistants (uses your plan)
